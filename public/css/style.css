@@ -43,7 +43,7 @@ body {
 }
 
 .nav-menu {
-    padding-left: 500px;
+    padding-left: 400px;
     display: flex;
     gap: 25px;
     align-items: center;

@@ -7,7 +7,7 @@
 <div class="container">
     <div class="hero-overlay">
         <p class="hero-text">
-            Rapi Cake & Bakery adalah salah satu pelopor pertama dalam bisnis roti modern di Indonesia. Didirikan pada tahun 2023, Produk kami sehat, bergizi, dan terjangkau oleh semua orang.
+            Daishy Cake & Bakery adalah salah satu pelopor pertama dalam bisnis roti modern di Indonesia. Didirikan pada tahun 2023, Produk kami sehat, bergizi, dan terjangkau oleh semua orang.
         </p>
     </div>
 

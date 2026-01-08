@@ -54,7 +54,7 @@
     <form style="max-width: 100%;">
         <div style="margin-bottom: 20px;">
             <label style="display: block; font-weight: 600; margin-bottom: 8px;">Nama</label>
-            <input type="text" value="rina" class="form-control" style="background: #e9ecef;" readonly>
+            <input type="text" value="daishy" class="form-control" style="background: #e9ecef;" readonly>
         </div>
 
         <div class="form-group-row">

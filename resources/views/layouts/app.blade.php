@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ config('app.name', 'Rina Cake Bakery') }}</title>
+    <title>{{ config('app.name', 'Daishy Cake Bakery') }}</title>
     <!-- Fonts -->
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
     <!-- Styles -->
@@ -15,13 +15,13 @@
     <!-- Top Bar -->
     <div class="top-bar">
         <span>+6281383951949</span>
-        <span>rina@teknokrat.ac.id | rapi-cake bakery Indonesia</span>
+        <span>daishy@teknokrat.ac.id | daishy-cake bakery Indonesia</span>
     </div>
 
     <!-- Main Header -->
     <header class="main-header">
         <a href="{{ url('/') }}" class="logo">
-            RINA-CAKE BAKERY
+            DAISHY-CAKE BAKERY
         </a>
 
         <nav class="nav-menu">
@@ -37,7 +37,7 @@
             </a>
             
             <div class="dropdown">
-                <button class="dropbtn"><i class="fas fa-user"></i> rina <i class="fas fa-caret-down"></i></button>
+                <button class="dropbtn"><i class="fas fa-user"></i> daishy <i class="fas fa-caret-down"></i></button>
                 <div class="dropdown-content">
                     <a href="#">Profile</a>
                     <a href="#">Logout</a>
@@ -55,10 +55,10 @@
     <footer>
         <div class="footer-content">
             <div class="footer-left">
-                <h3>RINA-CAKE BAKERY</h3>
+                <h3>DAISHY-CAKE BAKERY</h3>
                 <p>LAMPUNG TENGAH</p>
                 <p><i class="fas fa-phone"></i> +6281383951949</p>
-                <p><i class="fas fa-envelope"></i> rina@teknokrat.ac.id</p>
+                <p><i class="fas fa-envelope"></i> daishy@teknokrat.ac.id</p>
             </div>
             <div class="footer-right">
                 <div class="footer-menu-item">
@@ -70,7 +70,7 @@
             </div>
         </div>
         <div class="footer-bottom">
-            Copyright© RINA
+            Copyright© DAISHY
         </div>
     </footer>
 

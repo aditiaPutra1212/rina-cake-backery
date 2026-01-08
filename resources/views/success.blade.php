@@ -8,7 +8,7 @@
     </div>
 
     <p style="font-size: 16px; color: #333; font-weight: 500;">
-        Terimakasih Sudah Berbelanja di Rapi-Cake Bakery, Pesananmu sedang diproses silahkan tunggu barangmu dirumah ya.. :)
+        Terimakasih Sudah Berbelanja di Daishy-Cake Bakery, Pesananmu sedang diproses silahkan tunggu barangmu dirumah ya.. :)
     </p>
 
 </div>
